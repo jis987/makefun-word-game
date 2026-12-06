@@ -1,0 +1,36 @@
+/* Letterfall — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0f22;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f4f1ff;
+}
+
+.stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 8px;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  background: #141b3d;
+}
+
+.foot {
+  margin: 10px 4px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(244, 241, 255, 0.72);
+}
